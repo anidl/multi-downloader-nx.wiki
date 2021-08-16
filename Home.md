@@ -10,3 +10,4 @@ The usage of this application may also cause a violation of the Terms of Service
 This tool is not responsible for your actions; please make an informed decision before using this application.
 ```
 Alright then let's move on:
+1. [Before you do anything](https://github.com/anidl/funimation-downloader-nx/wiki/Before-doing-anything)
