@@ -9,3 +9,5 @@ While using the command line (cmd on Windows) you interact with the code version
 For the compiled version, you use `funi[extension] [Coustom Args]`, where [extension] is .exe on Windows or nothing on macOS and Linux.
 
 For the rest of this tutorial, I will refer to every command by using `node funi.js`.
+
+I assume that you've done every step as described [here](https://github.com/anidl/funimation-downloader-nx/wiki/Before-doing-anything)
